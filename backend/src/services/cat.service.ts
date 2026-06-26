@@ -13,25 +13,7 @@ export const getAllService = async () => {
 export const getSingleCatService = async (id: string) => {
   return await catModel.findById(id);
 };
-
-// export const searchCatService = async (qurey: string) => {
-//   return await catModel.find({
-//     $or: [
-//       {
-//         $name: {
-//           $regex: qurey,
-//           $option: "i",
-//         },
-
-//         $breed: {
-//           $regex: qurey,
-//           $option: "i",
-//         },
-//       },
-//     ],
-//   });
-// };
-
+ 
 
 export const searchCatService = async (query: string) => {
   return await catModel.find({

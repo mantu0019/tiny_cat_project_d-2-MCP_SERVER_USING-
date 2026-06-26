@@ -9,7 +9,7 @@ const ai = new GoogleGenAI({
 
 export  const generateAiResponse = async (promt:string) => {
   const interaction = await ai.interactions.create({
-    model: "gemini-2.5-flash",
+   model: "gemini-2.5-flash-lite",
     input: promt
   });
   return interaction.output_text
